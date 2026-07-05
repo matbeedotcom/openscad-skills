@@ -1,0 +1,4 @@
+interface:
+  display_name: "Render OpenSCAD"
+  short_description: "Render SCAD files with OpenSCAD"
+  default_prompt: "Use $render-openscad to render this .scad file to STL and PNG."
